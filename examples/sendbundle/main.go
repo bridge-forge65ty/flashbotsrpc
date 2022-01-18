@@ -16,7 +16,7 @@ func main() {
 	rpc.Debug = true
 
 	sendBundleArgs := flashbotsrpc.FlashbotsSendBundleRequest{
-		Txs:         []string{"YOUR_HASH"},
+		Txs:         []string{"YOUR_RAW_TX"},
 		BlockNumber: fmt.Sprintf("0x%x", 13281018),
 	}
 
